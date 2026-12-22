@@ -1,0 +1,48 @@
+EIGENE GRAFIKEN FÜR KONFISZIERT!
+================================
+
+Das Spiel erzeugt alle Grafiken selbst. Jede davon kann aber durch eine eigene
+PNG-Datei ersetzt werden. Das Spiel muss dafür nicht verändert werden.
+
+SO GEHT'S
+---------
+1. Im Ordner "grafik_vorlagen" liegen alle aktuellen Grafiken als PNG.
+   (Neu erzeugen mit:  python vorlagen_exportieren.py)
+2. Eine Vorlage im Malprogramm öffnen und bearbeiten.
+   Gut geeignet und kostenlos: Piskel (piskelapp.com, im Browser),
+   Aseprite (kostenpflichtig), Paint.NET, GIMP.
+3. Die fertige PNG mit GLEICHEM NAMEN in den passenden Unterordner von
+   "assets" legen, z. B.:
+      grafik_vorlagen/figuren/leo.png   ->  assets/figuren/leo.png
+4. Spiel starten. Fertig.
+   Zum Zurücksetzen die Datei aus "assets" einfach wieder löschen.
+
+REGELN
+------
+- Größe NICHT ändern (siehe unten). Das Spiel vergrößert die Bilder selbst.
+- Hintergrund durchsichtig lassen (PNG mit Transparenz).
+- Kein Weichzeichnen / Anti-Aliasing: harte Pixelkanten sehen am besten aus.
+- Dunkler Umriss um Figuren: Farbe (40, 30, 45) = #281E2D
+
+GRÖSSEN
+-------
+Figuren (assets/figuren/)   48 × 64 Pixel = 12 Bilder à 16 × 16
+    Spalten: Laufbild 1 (stehen), Laufbild 2 (Schritt), Laufbild 3 (Schritt)
+    Zeilen:  1 = nach unten, 2 = nach links, 3 = nach rechts, 4 = nach oben
+    Namen:   leo, schmalisch, schmalz, vater, ben, pfeiffer, kid1, kid2, kid3
+    Taube:   taube.png  16 × 14
+
+Kacheln (assets/tiles/)     16 × 16 Pixel
+    Untergründe: asphalt, grass, brick, floor, wall_inside ...
+    Gibt es mehrere Varianten (Name_0, Name_1 ...), ist jede eine eigene Datei,
+    z. B. kiosk_0 = Markise, kiosk_1 = Theke, kiosk_2 = Wand, kiosk_3 = Theke mit Schild.
+    Große Objekte: tree 24 × 30, suv 32 × 32, busstop 16 × 28
+
+Gegenstände (assets/items/) 16 × 16 (oder kleiner)
+    bottle, key, pausenbrot, energydrink
+
+FARBPALETTE (Vorschlag, damit alles zusammenpasst)
+-----------
+Umriss       #281E2D     Backstein   #A45642     Asphalt   #686B74
+Rasen        #5C9A4A     Holz        #96683E     Haut hell #F2CCAC
+Haut mittel  #D6A67C     Haut dunkel #966446    Leo-Pulli #3A6ECD

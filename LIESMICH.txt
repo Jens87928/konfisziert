@@ -1,0 +1,47 @@
+KONFISZIERT! – Spielbarer Prototyp (Prolog + Abschnitt 1: Vorhof)
+=================================================================
+
+STARTEN
+-------
+Voraussetzung: Python 3 (https://www.python.org/downloads/).
+Unter Windows bei der Installation "Add Python to PATH" anhaken.
+
+Windows:   Doppelklick auf "Spiel starten (Windows).bat"
+Mac/Linux: Terminal in diesem Ordner öffnen und eingeben:
+           python3 main.py
+
+Beim ersten Start wird Pygame (pygame-ce) automatisch installiert (braucht Internet).
+Falls das nicht klappt, einmal von Hand im Terminal ausführen:
+           python -m pip install pygame-ce
+
+STEUERUNG
+---------
+Pfeiltasten / WASD      laufen
+E / Enter / Leertaste   reden, untersuchen, Text weiter
+H                       Pausenbrot essen (+20 HP)
+M                       Karte ein/aus
+Esc                     Pause (im Kampfmenü: zurück)
+
+INHALT DES PROTOTYPS
+--------------------
+- Prolog mit Tutorial-Kampf gegen Frau Schmalisch (nicht gewinnbar)
+- Vorhof: 8 Pfandflaschen sammeln, Pfandautomat, Kuchenbasar
+- Gegner: Fünftklässler-Schwarm, Helikopter-Vater, Schülerlotse Ben
+- Boss: Frau Schmalz-Hübner (mit SUV-Rückwärtsgang)
+- Extra-Räume: Kiosk-Lager und Geräteschuppen mit 2 Schlüsseln
+- Ingame-Uhr: jeder Tod kostet 10 Minuten; um 23:59 ist Game Over
+
+DATEIEN
+-------
+main.py      Start, Spielschleife
+game.py      Spielzustand, Bildschirme, HUD, Skripte
+world.py     Karte, Bewegung, Kollision, Minimap
+battle.py    Rundenkampf
+vorhof.py    Prolog und Abschnitt 1 (Karte, Figuren, Dialoge)
+data.py      Moves, Items, Gegner (hier lässt sich das Balancing anpassen)
+ui.py        Textboxen, Balken, Menüs
+sprites.py   Pixel-Art: Figuren, Kacheln, Gegenstände (eigene PNGs: siehe GRAFIK_ANLEITUNG.txt)
+vorlagen_exportieren.py   speichert alle Grafiken als bearbeitbare PNG-Vorlagen
+settings.py  Fenstergröße, Uhrzeiten, Preise
+werkzeuge/   automatischer Testdurchlauf und Kampf-Simulation (fürs Balancing)
+PROJEKTSTAND.md   Überblick über Stand, Code-Aufbau und nächste Schritte
